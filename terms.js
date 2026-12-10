@@ -5,7 +5,7 @@ try { document.documentElement.dataset.theme = localStorage.getItem("theme") || 
 const list = document.createElement("ol");
 document.querySelectorAll("main section").forEach((section) => {
   const link = document.createElement("a");
-  link.href = "#" + section.id;
+  link.href = "emaindi-down.vercel.app" + section.id;
   link.textContent = section.querySelector("h2").textContent;
   const item = document.createElement("li");
   item.appendChild(link);
